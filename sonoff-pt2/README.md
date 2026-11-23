@@ -4,6 +4,8 @@
 
 Follow along with my Youtube video to discover and flash this camera! https://www.youtube.com/watch?v=82s4WcsuUYc
 
+Buy this cam on Amazon! https://s.wltechblog.com/LT2nD
+
 The images in the installers are updated once a week, you probably want to do a full upgrade after installing!
 
 # THIS PROCESS IS REVERSIBLE

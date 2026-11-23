@@ -2,7 +2,10 @@
 
 # This image will upgrade your camera from factory firmware to Thingino. Don't try to use this for upgrading afterwards!
 
-Installation video pending
+Installation video:  https://youtu.be/bcWXqF15FXg
+
+Buy the T110 on Amazon! https://s.wltechblog.com/lGsAN try coupon code 6BUSJ6C7
+
 
 If you have trouble, jump on our Discord channel and we'll help you out!
 

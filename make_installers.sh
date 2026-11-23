@@ -78,6 +78,34 @@ sudo losetup -d ${LOOP}
 # cleanup past tasks
 rm -rf mnt
 
+do_noorio_t110() {
+echo "#################### Noorio T110"
+WD=$(pwd)
+new_image
+cd ${WD}/mnt
+unzip -o ../assets/noorio.zip
+get_asset https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-noorio_t110_t41nq_gc4023_aic8800d.bin
+md5sum thingino-noorio_t110_t41nq_gc4023_aic8800d.bin > thingino-noorio_t110_t41nq_gc4023_aic8800d.bin.md5
+cd ${WD}
+close_image
+zip -o noorio-t110-and-t120/noorio-t110.zip sd.img
+rm sd.img
+}
+
+do_noorio_t120() {
+echo "#################### Noorio T120"
+WD=$(pwd)
+new_image
+cd ${WD}/mnt
+unzip -o ../assets/noorio.zip
+get_asset https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-noorio_t120_t41nq_gc8613_aic8800d.bin
+md5sum thingino-noorio_t120_t41nq_gc8613_aic8800d.bin > thingino-noorio_t120_t41nq_gc8613_aic8800d.bin.md5
+cd ${WD}
+close_image
+zip -o noorio-t110-and-t120/noorio-t120.zip sd.img
+rm sd.img
+}
+
 do_wyze_v2() {
 echo " ################### Let's create a Wyze V2 install image"
 WD=$(pwd)

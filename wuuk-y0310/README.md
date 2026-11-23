@@ -4,7 +4,7 @@
 
 This is one of my favorite cams! If you've been thinking about a fixed position, indoor camera, it's hard to go wrong with this one. And I like it way better than the Wyze V3.
 
-Buy your own! WUUK 2K Wired Cam Pro: https://wltechblog.com/to/E50WT
+Buy your own! WUUK 2K Wired Cam Pro: https://s.wltechblog.com/E50WT
 
 Installation video at https://youtu.be/CoI8cQoNL6g
 

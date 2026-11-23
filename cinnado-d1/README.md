@@ -1,5 +1,10 @@
 # Cinnado D1
 
+# As of November 2026, Cinnado D1 units are arriving with a ANYKA processor, making them unsupported. https://youtu.be/ADP9fimWr6o
+
+
+This installer remains for people who have existing units.
+
 # This image will upgrade your camera from factory firmware to Thingino. Don't try to use this for upgrading afterwards!
 
 # NOTE

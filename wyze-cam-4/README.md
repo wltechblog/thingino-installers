@@ -6,8 +6,10 @@ Previously, this device was unsupported due to their use of [SecureBoot](https:/
 # This image will upgrade your camera from factory firmware to Thingino. Don't try to use this for upgrading afterwards!
 
 This is a popular and current camera from Wyze, which normally retails for around $45 but can be often found closer to $37.
-Camera can be found at https://link.amazon/B00Powx6Y
-Installation video at (pending)
+
+Camera can be found at https://s.wltechblog.com/XkRtx
+
+Installation video at https://youtu.be/H0QLiC9QoQU
 
 # This process IS reversible
 
