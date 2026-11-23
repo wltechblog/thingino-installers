@@ -1,8 +1,10 @@
-# NOORIO T110
+# NOORIO T110 AND T120
+
+# NOTE: T120 is not ready yet but will be here soon!
 
 # This image will upgrade your camera from factory firmware to Thingino. Don't try to use this for upgrading afterwards!
 
-Installation video:  https://youtu.be/bcWXqF15FXg
+Installation video for T110:  https://youtu.be/bcWXqF15FXg
 
 Buy the T110 on Amazon! https://s.wltechblog.com/lGsAN try coupon code 6BUSJ6C7
 
