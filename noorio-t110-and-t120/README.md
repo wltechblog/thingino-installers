@@ -1,7 +1,5 @@
 # NOORIO T110 AND T120
 
-# NOTE: T120 is not ready yet but will be here soon!
-
 # This image will upgrade your camera from factory firmware to Thingino. Don't try to use this for upgrading afterwards!
 
 Installation video for T110:  https://youtu.be/bcWXqF15FXg
@@ -20,9 +18,9 @@ This backup is unique PER CAMERA, so if you don't save it somewhere yourself you
 
 # Installation Steps
 
-1. Download the zip file for the NOORIO T110 from this repository
+1. Download the zip file for the NOORIO T110 or T120 from this repository
 2. Use a sd image burning software such as Rufus or Raspberry Pi Imager to write the image to your sd card (any card 128MB or larger)
-3. Power off your camera and insert the sd card, thn power it on
+3. Power off your camera and insert the sd card, then power it on
 4. Wait around 3-4 minutes and you should see the camera's new wireless network for provisioning it.
 
 # Notes
