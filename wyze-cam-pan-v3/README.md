@@ -9,7 +9,7 @@ This is a popular and current camera from Wyze, which normally retails for aroun
 
 Camera can be found at https://s.wltechblog.com/Bd1HM
 
-Installation video pending!
+Installation video: https://youtu.be/J38_yVkxp5E
 
 # This process IS reversible
 
