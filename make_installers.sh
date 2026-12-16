@@ -153,6 +153,21 @@ zip -o wyze-cam-4/wyze-cam-4-sd.zip sd.img
 rm sd.img
 }
 
+do_wyze_pan_v3() {
+echo " ################### Let's create a Wyze V4 install image"
+new_image
+cd ${WD}/mnt
+cp ../assets/factory_wyzepan3_uvc .
+get_asset https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-wyze_campan3_t31x_gc2053_atbm6031.bin
+mkdir voice
+cd voice
+unzip ${WD}/assets/panv3-voice-card.zip
+cd ${WD}
+close_image
+zip -o wyze-cam-pan-v3/wyze-cam-pan-v3-sd.zip sd.img
+rm sd.img
+}
+
 do_aobocam_a12() {
 echo  "Let's create an Aobocam A12 install image"
 new_image
